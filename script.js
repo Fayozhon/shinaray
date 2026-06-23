@@ -145,16 +145,19 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 1050);
     }
 
-    // 4. Modal Choice Logic (Telegram Redirect)
-    const choiceBtns = document.querySelectorAll('.choice-btn');
-    choiceBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            const text = btn.getAttribute('data-text');
-            // Переход в Telegram для отправки сообщения
-            const tgLink = `https://t.me/share/url?url=&text=${encodeURIComponent(text)}`;
-            window.location.href = tgLink;
-        });
+   // 4. Modal Choice Logic (Telegram Redirect)
+const choiceBtns = document.querySelectorAll('.choice-btn');
+choiceBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const text = btn.getAttribute('data-text');
+        
+        // Создаем ссылку на твой аккаунт с предустановленным текстом
+        // Если нужно просто открыть профиль: https://t.me/Fayyozxon07
+        const tgLink = `https://t.me/Fayyozxon07?text=${encodeURIComponent(text)}`;
+        
+        window.open(tgLink, '_blank'); // Откроет в новой вкладке
     });
+});
 
     // 5. Countdown Timer (Target: July 1, 2026)
     const targetDate = new Date('July 1, 2026 00:00:00').getTime();
