@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>До встречи в Ташкенте!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="star-container"></div>
+    
+    <header class="hero">
+        <div class="glass-card main-card hidden">
+            <h1 class="glow-text">Привет, Шынарай!</h1>
+            <p class="subtitle">«Ну если мужчина хочет общаться, то найдёт любой способ» — и ты была абсолютно права! 😉</p>
+            <div class="welcome-badge">Июль уже близко ✨</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ТАЙМЕР -->
+        <section class="timer-section hidden">
+            <div class="glass-card timer-card">
+                <h2>До июля осталось:</h2>
+                <div class="countdown" id="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <p>Дней</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <p>Часов</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <p>Минут</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <p>Секунд</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="places">
+            <h2 class="section-title hidden">Что нас ждет?</h2>
+            <div class="cards-grid">
+                <div class="glass-card place-card hidden" style="--delay: 1;">
+                    <div class="card-icon">🌆</div>
+                    <h3>Ташкент Сити</h3>
+                    <p>Современный центр с небоскребами, красивыми парками и поющими фонтанами.</p>
+                </div>
+                <div class="glass-card place-card hidden" style="--delay: 2;">
+                    <div class="card-icon">🏰</div>
+                    <h3>Magic City</h3>
+                    <p>Сказочный городок, где можно гулять часами и делать красивые фото.</p>
+                </div>
+                <div class="glass-card place-card hidden" style="--delay: 3;">
+                    <div class="card-icon">🏔️</div>
+                    <h3>Горы Амирсой</h3>
+                    <p>Свежий воздух, канатка и потрясающие виды совсем недалеко от города.</p>
+                </div>
+                <div class="glass-card place-card hidden" style="--delay: 4;">
+                    <div class="card-icon">🍽️</div>
+                    <h3>Вкусная еда</h3>
+                    <p>Настоящий плов, самса и восточные сладости, которые нужно попробовать.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive-section hidden">
+            <div class="glass-card message-card" id="date-card">
+                <h2>Самый важный вопрос</h2>
+                <p>Я нашел способ общаться через звезды, нашел способ сделать этот сайт... Теперь дело за малым.</p>
+                <h3 style="margin: 2rem 0; font-size: 1.5rem; color: #fff;">Пойдешь со мной на свидание, когда приедешь в Ташкент?</h3>
+                <div class="buttons-container" id="buttons-container">
+                    <button id="yes-btn" class="glow-btn yes-btn">Да, конечно! 💖</button>
+                    <button id="no-btn" class="glow-btn no-btn">Нет</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="secret-section">
+            <p>Есть секретное слово?</p>
+            <div class="secret-input-container">
+                <input type="text" id="secret-input" placeholder="Введи пароль..." autocomplete="off">
+                <button id="secret-btn" class="glow-btn small-btn">ОК</button>
+            </div>
+            <p id="secret-message" class="hidden-message"></p>
+        </div>
+        <p>Сделано с душой для твоего приезда • Июль</p>
+    </footer>
+
+    <!-- ПЛЕЕР -->
+    <div class="music-player">
+        <button id="music-toggle" class="music-btn">🎵 Включить музыку</button>
+        <audio id="bg-music" loop>
+            <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ СВИДАНИЯ -->
+    <div class="modal-overlay" id="date-modal">
+        <div class="glass-card modal-card">
+            <h2>Ура! 🎉</h2>
+            <p>Куда пойдем в первую очередь?</p>
+            <div class="choice-grid">
+                <button class="choice-btn" data-text="Я согласна! Пойдем пить кофе ☕">☕ Пить кофе и болтать</button>
+                <button class="choice-btn" data-text="Я согласна! Идем гулять по парку 🎡">🎡 Гулять по вечернему парку</button>
+                <button class="choice-btn" data-text="Я согласна! Хочу вкусный плов 🍽️">🍽️ Есть вкусный плов</button>
+                <button class="choice-btn" data-text="Я согласна! Пусть это будет сюрпризом 🎁">🎁 Пусть это будет сюрпризом</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
